@@ -3,7 +3,7 @@ _meticumedia_'s main interface is organized by tabs. Each tab allows the user to
 ## Tv Shows Tab ##
 The TV shows tab displays the TV shows found in TV folders and episodes for those shows.
 
-![TV Show Tab](http://wiki.meticumedia.googlecode.com/hg/Images/Interface/TvShowsTab.jpg)
+![TV Show Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/TvShowsTab.jpg)
 
 TV folders specified in the settings are scanned for TV shows, where each sub-folders is automatically matched to a show in an online database.
 
@@ -21,7 +21,7 @@ Selecting a show in the displayed list will cause it to its information and epis
 ## TV Schedule Tab ##
 Displays a list of recent or upcoming TV episodes (from shows in TV folders).
 
-![TV Schedule Tab](http://wiki.meticumedia.googlecode.com/hg/Images/Interface/TvScheduleTab.jpg)
+![TV Schedule Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/TvScheduleTab.jpg)
 
 The setup area allows the user to control what is displayed:
   * Recent/Upcoming drop-down: selects whether to display episodes that have recently been aired or episodes that will be aired in the near future
@@ -33,7 +33,7 @@ Results can be filters based on missing status if desired. By default the schedu
 ## Movies Tab ##
 Displays the movies found in movie folders.
 
-![Movies Tab](http://wiki.meticumedia.googlecode.com/hg/Images/Interface/MoviesTab.jpg)
+![Movies Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/MoviesTab.jpg)
 
 Movies folders specified in the settings are scanned for movies, where each sub-folders is automatically matched to a movie in an online database ([The Movie Database](http://www.TheMovieDb.org)).
 
@@ -49,7 +49,7 @@ The movies in the list will be colored as follows:
 ## Scan Tab ##
 Allows the user to perform scans of the TV folders, movie folders, or scan folders and creates a list of organization actions that can be performed.
 
-![Scan Tab](http://wiki.meticumedia.googlecode.com/hg/Images/Interface/ScanTab.jpg)
+![Scan Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/ScanTab.jpg)
 
 There are 5 types of scans that can be performed:
   * Scan folder check: analyzes each file in each scan folders (specified in settings), attempts to match the file to a movie or TV show, and proposes an action to move (or copy) those files to a TV or movie folder with the file name formatted nicely
@@ -67,7 +67,7 @@ Typically some of the item in the list contain actions (e.g. rename, move, delet
 ## Queue Tab ##
 Queue of current organization action being processed (runs asynchronously, so that interface is not busy while items are being process).
 
-![Queue Tab](http://wiki.meticumedia.googlecode.com/hg/Images/Interface/QueueTab.jpg)
+![Queue Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/QueueTab.jpg)
 
 The entire queue can be paused by clicking the 'Pause' button. Each item in the list can be modified by righ-clicking and selecting and action, or by clicking on one of the buttons:
   * ||: pause the selected item(s)
@@ -81,6 +81,6 @@ The entire queue can be paused by clicking the 'Pause' button. Each item in the 
 ## Log Tab ##
 List of previously performed organization actions.
 
-![Log Tab](http://wiki.meticumedia.googlecode.com/hg/Images/Interface/LogTab.jpg)
+![Log Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/LogTab.jpg)
 
 Move, copy, and rename actions can be undone by right clicking on items in the list and selecting 'Undo Action'.( Delete actions are permanent and cannot be undone.)
