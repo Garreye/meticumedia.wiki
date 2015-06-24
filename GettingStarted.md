@@ -31,50 +31,50 @@ Below is a simple TV folder/file hierarchy example:
         * The.wire.s02e01e02.avi
 
 In this example 'C:/TV Series' is the root TV folder; all the user would need to do is specify it as a root folder as follows:
-  1. Open the settings<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_1.png' /><br>
-<ol><li>Select the TV Folders Tab<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_2.png' /><br>
-</li><li>Click the 'Add' button<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_3.png' /><br>
-</li><li>Select the 'C:/TV Series' folder and click 'OK'<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_4.png' /><br>
-</li><li>The folder should now appear in the list. Click 'OK'<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_5.png' /><br></li></ol>
+  1. Open the settings<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_1.png' /><br>
+<ol><li>Select the TV Folders Tab<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_2.png' /><br>
+</li><li>Click the 'Add' button<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_3.png' /><br>
+</li><li>Select the 'C:/TV Series' folder and click 'OK'<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_4.png' /><br>
+</li><li>The folder should now appear in the list. Click 'OK'<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_5.png' /><br></li></ol>
 
 Now that the root folder has been specified, <i>meticumedia</i> will begin analyzing the new TV folder. On the 'TV Shows' tab the progress bar will indicate it's progress in updating the folder.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample2_1.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample2_1.png' />
 
 
 Once the updating is complete the content (show) folders will appear in the list in the TV shows tab:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample2_2.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample2_2.png' />
 
 <i>meticumedia</i> has successfully identifies 3 out of the 4 shows in the TV folder. For the show 'Frank Herbert's Dune' it was unable to match it to the online database, as such it is highlighted red. This show can be specified as follows:<br>
-<ol><li>Right-click on the 'C:\TV Series\Frank Herbert's Dune' item and select 'Edit' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample3_1.png' /><br>
-</li><li>The TV show editor will appear with the search display. Click 'Search'. (Please be patient as it can take some time to do search, depending on the response time of the server) <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample3_2.png' /><br>
-</li><li>Select the correct show 'Dune' from the list and click 'Set' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample3_3.png' /><br>
-</li><li>The show is now properly set. Click 'OK' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample3_4.png' /><br></li></ol>
+<ol><li>Right-click on the 'C:\TV Series\Frank Herbert's Dune' item and select 'Edit' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample3_1.png' /><br>
+</li><li>The TV show editor will appear with the search display. Click 'Search'. (Please be patient as it can take some time to do search, depending on the response time of the server) <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample3_2.png' /><br>
+</li><li>Select the correct show 'Dune' from the list and click 'Set' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample3_3.png' /><br>
+</li><li>The show is now properly set. Click 'OK' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample3_4.png' /><br></li></ol>
 
-The show folder is now properly identified in the TV shows list: <img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample3_5.png' />
+The show folder is now properly identified in the TV shows list: <img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample3_5.png' />
 
 
 Clicking on any of the shows in the list will load it's episodes into the list below:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_1.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_1.png' />
 
 
 The episodes for the show are displayed in the list. Notice that when the show Dune is select the episode file 'dune.s01e01.avi' that is in the folder was found and matched to the first episode, but the other 2 episode are flagged as missing.<br>
 <br>
 Now that all the TV show folders are setup, we can start organizing those folders. Go to the 'Scan' tab, select the 'TV Missing/Rename' option, and click Run. This scan analyzes the TV show folders and looks for episodes that are missing and episodes that need to be organized.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_2.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_2.png' />
 
 
 The progress bar will update as it performs the scan. Once the scan is complete the results will be placed in the list below.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_3.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_3.png' />
 
 
 The scan has identified TV episode files that need to be renamed, as well as all the episodes that are missing for all shows. The missing episodes are for informational purposes for the user, by default there is no action to be performed for these items. (The user can right-click and select locate to identify the location of the episode on their computer if applicable.) To hide that missing episode, uncheck the 'None' check box under 'Action Filter'.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_4.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_4.png' />
 
 
 There are now 5 rename actions which are in the list. 4 of these items are episode file renames; <i>meticumedia</i> formats all episode file names in the format specified in the settings. By default this format is:<br>
@@ -90,19 +90,19 @@ All of the items in this list are simply proposed actions. By default items with
 <br>
 Now, to actual perform the actions click the 'Add Checked To Queue' button:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_5.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_5.png' />
 
 
 <i>meticumedia</i> will automatically move to the 'Queue' tab where all of the items will be added:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_6.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_6.png' />
 
 
 The queue progress bar will indicate the progress of each item in the list. Once an item has been completed it will be removed from the list.<br>
 <br>
 All completed action will be logged for future reference. Simply go to the 'Log' tab to see a history of all the actions performed:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample4_7.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample4_7.png' />
 
 <h2>Movie Example</h2>
 Below is a simple movie folder/file hierarchy example:<br>
@@ -125,43 +125,43 @@ Below is a simple movie folder/file hierarchy example:<br>
 Setting up these folders is slightly more complicated than in the TV example, because there are 2 root folders in this case 'C:\Movies' and 'C:\Movies\Star Wars'. The 'Star Wars' folder is a child root folder of 'C:\Movies' and must be setup as such. If this is not done, <i>meticumedia</i> will assume that 'Star Wars' is a single movie and with deal with it as such.<br>
 <br>
 To setup these folders in the settings do the following:<br>
-<ol><li>Open the settings <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_1.png' /><br>
-</li><li>Select the 'Movie Folders' Tab <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample1_1.png' /><br>
-</li><li>Click the 'Add' button <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_3.png' /><br>
-</li><li>Select the 'C:/Movies' folder and click 'OK' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample1_3.png' /><br>
-</li><li>The folder should now appear in the list. Click on it, and then hit the 'Add Subfolder' button.<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample1_4.png' /><br>
-</li><li>Select the 'Star Wars' folder and click 'OK' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample1_5.png' /><br>
-</li><li>'Star Wars' will now appear as a child of 'C:/Movies'. Click 'OK'<br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample1_6.png' /><br></li></ol>
+<ol><li>Open the settings <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_1.png' /><br>
+</li><li>Select the 'Movie Folders' Tab <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample1_1.png' /><br>
+</li><li>Click the 'Add' button <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_3.png' /><br>
+</li><li>Select the 'C:/Movies' folder and click 'OK' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample1_3.png' /><br>
+</li><li>The folder should now appear in the list. Click on it, and then hit the 'Add Subfolder' button.<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample1_4.png' /><br>
+</li><li>Select the 'Star Wars' folder and click 'OK' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample1_5.png' /><br>
+</li><li>'Star Wars' will now appear as a child of 'C:/Movies'. Click 'OK'<br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample1_6.png' /><br></li></ol>
 
 
 Now that the movie root folders have been specified <i>meticumedia</i> will begin analyzing the new folders. On the 'Movies' tab the progress bar will indicate it's progress in updating the folder.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample2_1.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample2_1.png' />
 
 
 Once the updating is complete the content folder will appear in the list of Movies:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample2_2.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample2_2.png' />
 
 
 <i>meticumedia</i> has successfully identifies 4 out of the 5 movie folder. For the show 'donie darko' it was unable to match it to the online database (due to there being no space in the folder name), as such it is highlighted red. This movie can be specified as follows:<br>
-<ol><li>Click on the 'C:\Movies\donniedarko'  item and select 'Edit' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample3_1.png' /><br>
-</li><li>The Movie editor will appear with the search display. Add a space in the text to change it to 'donnie darko'. Click 'Search'. (Please be patient as it can take some time to do search, depending on the response time of the server) <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample3_2.png' /><br>
-</li><li>Select the correct show 'Donnie Darko' from the list and click 'Set' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample3_3.png' /><br>
-</li><li>The movie is now properly set. Click 'OK' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample3_4.png' /><br></li></ol>
+<ol><li>Click on the 'C:\Movies\donniedarko'  item and select 'Edit' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample3_1.png' /><br>
+</li><li>The Movie editor will appear with the search display. Add a space in the text to change it to 'donnie darko'. Click 'Search'. (Please be patient as it can take some time to do search, depending on the response time of the server) <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample3_2.png' /><br>
+</li><li>Select the correct show 'Donnie Darko' from the list and click 'Set' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample3_3.png' /><br>
+</li><li>The movie is now properly set. Click 'OK' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample3_4.png' /><br></li></ol>
 
 The show folder is now properly identified in the TV shows list:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample4_1.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample4_1.png' />
 
 
 Now that all the Movie content folders are setup, we can start organizing those folders. Go to the 'Scan' tab, select the 'Movie Folder Check', and click Run. This scan analyzes the Movie folders and looks for files that aren't in a content folder and for files and folders that need to be renamed.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample4_2.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample4_2.png' />
 
 The progress bar will update as it performs the scan. Once the scan is complete the results will be placed in the list below.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample4_3.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample4_3.png' />
 
 
 There are organizational items in the list for all levels in the movie hierarchy. Content folders are renamed with a consistent format, which is:<br>
@@ -195,12 +195,12 @@ For the example hierarchy the proposed actions are:<br>
 
 To perform these actions, click the 'Add Checked to Queue' button:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample4_4.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample4_4.png' />
 
 
 <i>meticumedia</i> will automatically move to the 'Queue' tab where all of the items will be added:<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/MovieExample4_5.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample4_5.png' />
 
 The queue progress bar will indicate the progress of each item in the list. Once an item has been completed it will be removed from the list.<br>
 <br>
@@ -211,20 +211,20 @@ Scan folders are folders that can be scanned for new TV and/or movie files. Typi
 <br>
 The TV/movie folder that will be chosen to move files to is the one that is set to the default in the settings. The folder will be highlighted in blue to indicate that it is the default.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolder1.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolder1.png' />
 
 
 To set a different folder as the default select it in the list (in the 'Movie Folders' or 'Tv Folders' tabs in the settings), check the 'Default' check box, click 'Update' and then click 'OK':<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolder2.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolder2.png' />
 
 <h2>Scan Folder Example</h2>
 In this example the directory 'C:\Downloads' is the directory where new TV and movie files are placed when downloaded. To setup this folder as a scan directory the user would do the following:<br>
-<ol><li>Open the settings <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/TvExample1_1.png' /><br>
-</li><li>Select the 'Scan Folders' Tab <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample1_1.png' /><br>
-</li><li>Click the 'Add' button <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample1_2.png' /><br>
-</li><li>Select the 'C:\Downloads' folder, and click 'OK' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample1_3.png' /><br>
-</li><li>The new folder will appear in the list of folders. Click 'OK' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample1_4.png' /><br></li></ol>
+<ol><li>Open the settings <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample1_1.png' /><br>
+</li><li>Select the 'Scan Folders' Tab <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample1_1.png' /><br>
+</li><li>Click the 'Add' button <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample1_2.png' /><br>
+</li><li>Select the 'C:\Downloads' folder, and click 'OK' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample1_3.png' /><br>
+</li><li>The new folder will appear in the list of folders. Click 'OK' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample1_4.png' /><br></li></ol>
 
 In this example the scan folder will have the following files in it:<br>
 <ul><li>30.Rock.S01E02.HDTV.x264-LOL.avi<br>
@@ -237,12 +237,12 @@ In this example the scan folder will have the following files in it:<br>
 
 To run a scan on the scan folder, go to the 'Scan' tab, selected the 'Directory Check' option, and click 'Run':<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample2_1.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample2_1.png' />
 
 
 The progress bar will update as it performs the scan. Once the scan is complete the results will be placed in the list below.<br>
 <br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample2_2.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample2_2.png' />
 
 
 Below is a summary of the proposed actions:<br>
@@ -255,25 +255,25 @@ Below is a summary of the proposed actions:<br>
 </li><li>thewire.203.hdtv-lol.mp4 - Move into the existing folder for the show 'The Wire' (setup in earlier TV folder example) and rename it 'The Wire - s02e03 - Hot Shots.avi'</li></ul>
 
 The 2 items that <i>meticumedia</i> was unable to match are the first and second part of the Star Wars Episode III movie. It was unable to match to them because of the abbreviation of the movie name. Action for these items can be specified manually as follows:<br>
-<ol><li>Right-click on the 'sw.ep3.cd1.avi' item and select 'Edit Action' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample3_1.png' /><br>
-</li><li>The Scan Item Modifier window will appear. Select the 'Move' action option and the 'Movie' Category' option. <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample3_2.png' /><br>
-</li><li>In the movie area: enter 'star wars episode 3' into the movie search field and click the 'Search' button <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample3_3.png' /><br>
-</li><li>Select the 'Star Wars: Episode III' item and click 'Set' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample3_4.png' /><br>
-</li><li>The movie is now set. Click the 'OK' button <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample3_5.png' /><br>
-</li><li>The move action set will now be shown in the scan items list. The item 'sw.ep3.cd2.avi' has automatically been updated to match the changes made to the 'sw.ep3.cd1.avi' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample3_6.png' /><br></li></ol>
+<ol><li>Right-click on the 'sw.ep3.cd1.avi' item and select 'Edit Action' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample3_1.png' /><br>
+</li><li>The Scan Item Modifier window will appear. Select the 'Move' action option and the 'Movie' Category' option. <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample3_2.png' /><br>
+</li><li>In the movie area: enter 'star wars episode 3' into the movie search field and click the 'Search' button <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample3_3.png' /><br>
+</li><li>Select the 'Star Wars: Episode III' item and click 'Set' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample3_4.png' /><br>
+</li><li>The movie is now set. Click the 'OK' button <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample3_5.png' /><br>
+</li><li>The move action set will now be shown in the scan items list. The item 'sw.ep3.cd2.avi' has automatically been updated to match the changes made to the 'sw.ep3.cd1.avi' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample3_6.png' /><br></li></ol>
 
 The 2 items have been set to create a folder in the 'C:\Movies' root folder (because it is the default), but we want to put this in the 'C:\Movies\Star Wars' root folder. To change the root folder do the following:<br>
-<ol><li>Select both Star  Wars items (click on the first one, hold the 'Ctrl' button on your keyboard, and then click on the second one) <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample4_1.png' /><br>
-</li><li>Right click on one of the selected item, mouse over the 'Set Destination Movie Folder' and click 'C:\Movies\Star Wars' <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample4_2.png' /><br>
-</li><li>The items will now create their content folders in the proper root folder <br><img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample4_3.png' /><br></li></ol>
+<ol><li>Select both Star  Wars items (click on the first one, hold the 'Ctrl' button on your keyboard, and then click on the second one) <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample4_1.png' /><br>
+</li><li>Right click on one of the selected item, mouse over the 'Set Destination Movie Folder' and click 'C:\Movies\Star Wars' <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample4_2.png' /><br>
+</li><li>The items will now create their content folders in the proper root folder <br><img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample4_3.png' /><br></li></ol>
 
 
 Now that all the scan folder items are properly set, we want to perform the actions. To perform the actions, click the 'Add Checked to Queue' button (making sure that all the items are checked):<br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample4_4.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample4_4.png' />
 
 
 <i>meticumedia</i> will automatically move to the 'Queue' tab where all of the items will be added:<br>
-<img src='http://wiki.meticumedia.googlecode.com/hg/Images/getting_started/ScanFolderExample4_5.png' />
+<img src='https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample4_5.png' />
 
 
 The queue progress bar will indicate the progress of each item in the list. Once an item has been completed it will be removed from the list.<br>

@@ -1,4 +1,3 @@
-# Overview #
 _meticumedia_ is a windows application which automates TV and movie file organization:
   * Rename TV episode files to user-defined format (with handling for double episodes)
   * Rename movie files to user-defined format
@@ -6,10 +5,10 @@ _meticumedia_ is a windows application which automates TV and movie file organiz
   * Check for missing TV episodes
   * Move files from your download folder
 
-# Downloads #
+# Installation #
 Downloads available at [Google drive](https://drive.google.com/folderview?id=0B1Haz1DPaT-2NmM3SWJaVXVsbVk&usp=sharing).
 
-A [getting started guide](https://github.com/Garreye/meticumedia/wiki/GettingStarted) is available.
+See the [getting started guide](https://github.com/Garreye/meticumedia/wiki/GettingStarted) for basics on using _meticumedia_.
 
 # Settings #
 The settings in _meticumedia_ allow the user to specify:
@@ -28,9 +27,7 @@ _meticumedia_ has the following tabs in its interface:
   * Queue - queue of current organization action being processed (runs asynchronously, so that interface is not busy while items are being process)
   * Log - list of previously performed organization actions
 
-
-
-More info on interface [here](https://github.com/Garreye/meticumedia/blob/master/Wiki/Interface.md)
+More info on [interface page](https://github.com/Garreye/meticumedia/wiki/Interface)
 
 # Development #
 _meticumedia_ is written in C# and developed in Visual Studio Express 2012. If you wish to contribute to the project please contact me and we can work out how you can help.
