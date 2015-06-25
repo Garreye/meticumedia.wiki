@@ -226,15 +226,15 @@ Below is a summary of the proposed actions:
 - 30.Rock.S01E02.HDTV.x264-LOL.avi - Move into the existing folder for the show '30 Rock' (setup in earlier TV folder example) and rename it '30 Rock - s01e02 - The Aftermath.avi'
 - Seinfeld.S09E23E24.HDTV.x264-LOL.avi - Rename the file to 'Seinfeld - s09e23e24 - The Finale (1 & 2).avi', create a folder for it in 'C:\TV Series' (the root TV folder set as default in settings), and move it there (the show 'Seinfeld' was not previously setup as a show, but _meticumedia_ was still able to identify it and propose actions accordingly)
 - Seven Psychopaths 2012 720p BRRip AC3 x264 Blurg.mkv - Rename the file to 'Seven Psychopaths \[2012\]\[720p\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
-- sw.ep3.cd1.avi - <i>meticumedia</i> was unable to identify this file, no action proposed
-- sw.ep3.cd2.avi - <i>meticumedia</i> was unable to identify this file, no action proposed
+- sw.ep3.cd1.avi - _meticumedia_ was unable to identify this file, no action proposed
+- sw.ep3.cd2.avi - _meticumedia_ was unable to identify this file, no action proposed
 - thematrix.xvid.avi - Rename the file to 'The Matrix \[1999\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
-- thewire.203.hdtv-lol.mp4 - Move into the existing folder for the show 'The Wire' (setup in earlier TV folder example) and rename it 'The Wire - s02e03 - Hot Shots.avi'</li></ul>
+- thewire.203.hdtv-lol.mp4 - Move into the existing folder for the show 'The Wire' (setup in earlier TV folder example) and rename it 'The Wire - s02e03 - Hot Shots.avi'
 
 The 2 items that _meticumedia_ was unable to match are the first and second part of the Star Wars Episode III movie. It was unable to match to them because of the abbreviation of the movie name. Action for these items can be specified manually as follows:
 
 1. Right-click on the 'sw.ep3.cd1.avi' item and select 'Edit Action' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample3_1.png)
-2. The Organization Item Editor window will appear. Select the 'Move' action option and the 'Movie' Category' option. In the movie area enter 'star wars episode 3' into the movie search entry and click the 'Search' button. <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample3_2.png)
+2. The Organization Item Editor window will appear. Select the 'Move' action option and the 'Movie' Category option. In the movie area enter 'star wars episode 3' into the movie search entry and click the 'Search' button. <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample3_2.png)
 3. Select the 'Star Wars: Episode III' item and click 'Use Selected ID' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample3_3.png)
 4. The movie is now set. Click the 'OK' button <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample3_4.png)
 5. The move action set will now be shown in the scan items list. The item 'sw.ep3.cd2.avi' has automatically been updated to match the changes made to the 'sw.ep3.cd1.avi' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample3_5.png)
@@ -245,7 +245,7 @@ The 2 items have been set to create a folder in the 'C:\Movies' root folder (bec
 2. Right click on one of the selected item, mouse over the 'Set Destination Movie Folder' and click 'C:\Movies\Star Wars' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample4_2.png)
 3. The items will now create their content folders in the proper root folder <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample4_3.png)
 
-Now that all the scan folder items are properly set, we want to perform the actions. To perform the actions, click the 'Add Checked to Queue' button (making sure that all the items are checked):<br>
+Now that all the scan folder items are properly set, we want to perform the actions. To do this, click the 'Add Checked to Queue' button (making sure that all the items are checked):<br>
 ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample4_4.png)
 
 _meticumedia_ will automatically move to the 'Queue' tab where all of the items will be added:<br>
