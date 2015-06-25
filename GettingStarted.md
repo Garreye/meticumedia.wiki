@@ -17,7 +17,7 @@ If your TV and/or movie folders are currently very unorganized (i.e. no folder s
 
 ## TV Example ##
 ### File/Folder Hierarchy
-Below is a simple TV folder/file hierarchy example:
+Below is a simple TV folder/file hierarchy that is used for this example:
 
   * C:\TV Series\
     * 30 Rock\
@@ -35,12 +35,12 @@ Below is a simple TV folder/file hierarchy example:
 In this example 'C:/TV Series' is the root TV folder; all the user would need to do is specify it as a root folder as follows:
 
 1. Open the settings<br>![Settings](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_1.png)
-2. Select the TV Folders Tab<br>![TV Tab](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_2.png)\
+2. Select the TV Root Folders Tab<br>![TV Tab](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_2.png)\
 3. Click the 'Add' button<br>![Add Button](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_3.png)
 4. Browse to the 'C:/TV Series' folder and click 'Select Folder'![Select Folder](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_4.png)
 5. The folder should now appear in the list. Click 'OK'<br>![Click OK](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_5.png)
 
-Now that the root folder has been specified, _meticumedia_ will begin analyzing the new TV folder. On the 'TV Shows' tab the progress bar will indicate it's progress in updating the folder. <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample2_1.png)
+Now that the root folder has been specified, _meticumedia_ will begin analyzing the new TV folder. On the 'TV Shows' tab the progress bar will indicate its progress in updating the folder. <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample2_1.png)
 
 Once the updating is complete the content folders (TV show folders) will appear in the list in the TV shows tab: <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample2_2.png)
 
@@ -53,7 +53,7 @@ _meticumedia_ has successfully identifies 3 out of the 4 shows in the TV folder.
 3. Select the correct show 'Frank Herbert's Dune' from the list and click 'Use Selected ID'. <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample3_4.png)
 4. The show is now properly set. Click 'OK'. <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample3_5.png)
 
-The show folder is now properly identified in the TV shows list: <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample3_6.png)
+The show folder is now properly identified in the TV shows list. <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample3_6.png)
 
 ### View Show Info
 Clicking on a show in the list will load it into the right side of the interface: <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample4_1.png)
@@ -86,7 +86,7 @@ The queue progress bar will indicate the progress of each item in the list. All 
 
 ## Movie Example
 ### File/Folder Hierarchy
-Below is a simple movie folder/file hierarchy example:
+Below is a simple movie folder/file hierarchy used for this example:
 
 - C:\Movies\
    - donniedarko\
@@ -110,14 +110,14 @@ Setting up these folders is slightly more complicated than in the TV example, be
 To setup these folders in the settings do the following:
 
 1. Open the settings <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample1_1.png)
-2. Select the 'Movie Folders' Tab <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_1.png)
+2. Select the 'Movie Root Folders' Tab <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_1.png)
 3. Click the 'Add' button <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_2.png)
 4. Browse to the 'C:/Movies' folder and click 'Select Folder' <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_3.png)
 5. The folder should now appear in the list. Click on it, and then hit the 'Set a Sub-Folder as Child Root Folder' button.<br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_4.png)
 6. Select the 'Star Wars' folder and click 'OK' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_5.png)
 7. 'Star Wars' will now appear as a child of 'C:/Movies'. Click 'OK'<br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_6.png)
 
-Now that the movie root folders have been specified _meticumedia_ will begin analyzing the new folders. On the 'Movies' tab the progress bar will indicate it's progress in updating the folder.<br>
+Now that the movie root folders have been specified _meticumedia_ will begin analyzing the new folders. On the 'Movies' tab the progress bar will indicate its progress in updating the folder.<br>
 ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample2_1.png)
 
 Once the updating is complete the content folders will appear in the list of Movies.<br>
@@ -189,7 +189,7 @@ Scan folders are folders that can be scanned for new TV and/or movie files. Typi
 The TV/movie folder that will be chosen to move files to is the one that is set to the default in the settings. The folder will be highlighted in blue to indicate that it is the default.<br>
 ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolder1.png)
 
-To set a different folder as the default select it in the list (in the 'Movie Root Folders' or 'Tv Root Folders' tabs in the settings), check the 'Default' check box, click 'Update' and then click 'OK':<br>
+To set a different folder as the default select it in the list (in the 'Movie Root Folders' or 'TV Root Folders' tabs in the settings), check the 'Default' check box, click 'Update' and then click 'OK':<br>
 ![]('https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolder2.png)
 
 ### File/Folder Hierarchy
@@ -215,7 +215,7 @@ In this example the directory 'C:\Downloads' is the directory where new TV and m
 5. The new folder will appear in the list of folders. Click 'OK' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample1_4.png)
 
 ### Run Scan
-To run a scan on the scan folder, go to the 'Scan' tab, selected the 'Directory Check' option, and click 'Run':<br>
+To run a scan on the scan folder, go to the 'Scan' tab, select the 'Directory Check' option, and click 'Run':<br>
 ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample2_1.png)
 
 The progress bar will update as it performs the scan. Once the scan is complete the results will be placed in the list below.<br>
@@ -228,7 +228,7 @@ Below is a summary of the proposed actions:
 - Seven Psychopaths 2012 720p BRRip AC3 x264 Blurg.mkv - Rename the file to 'Seven Psychopaths \[2012\]\[720p\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
 - sw.ep3.cd1.avi - <i>meticumedia</i> was unable to identify this file, no action proposed
 - sw.ep3.cd2.avi - <i>meticumedia</i> was unable to identify this file, no action proposed
-- thematrix.xvid.avi - Rename the file to 'The Matrix <a href='1999.md'>1999</a>.mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
+- thematrix.xvid.avi - Rename the file to 'The Matrix \[1999\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
 - thewire.203.hdtv-lol.mp4 - Move into the existing folder for the show 'The Wire' (setup in earlier TV folder example) and rename it 'The Wire - s02e03 - Hot Shots.avi'</li></ul>
 
 The 2 items that _meticumedia_ was unable to match are the first and second part of the Star Wars Episode III movie. It was unable to match to them because of the abbreviation of the movie name. Action for these items can be specified manually as follows:
