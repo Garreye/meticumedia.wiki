@@ -1,4 +1,3 @@
-# Getting Started #
 This guide attempts to explain how _meticumedia_ works and how to use it. This is done primarily through examples. These example may not match exactly what you will need to setup _meticumedia_, but should give a general understanding of the application.
 
 It should be noted that this application is still in development, so some of the screenshots may be out of date.
