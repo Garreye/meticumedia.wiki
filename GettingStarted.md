@@ -67,7 +67,7 @@ The progress bar will update as it performs the scan. Once the scan is complete 
 
 The scan has identified 4 TV episode files that need to be renamed. _meticumedia_ formats all episode file names in the format specified in the settings. By default this format is:
 
-<show name\> - sXXeYY - <episode title\>
+show name - sXXeYY - episode title
 
 Note that meticumedia will detect double episode files and name them accordingly \(e.g. the file 'The.wire.s02e01e02.avi' will be renamed to 'The Wire - s02e01e02 - Ebb Tide & Collateral Damage.avi')
 
@@ -76,7 +76,7 @@ If you prefer a different format for TV file names it can be specified in the se
 All of the items in this list are simply proposed actions. By default items with an action are checked, but the user can uncheck any items they do not wish to have done. In this example we will leave all items checked.
 
 Now, to actual perform the actions click the 'Add Checked To Queue' button:<br>
-![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample/TvExample4_4.png)
+![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample4_4.png)
 
 _meticumedia_ will automatically move to the 'Queue' tab where all of the items will be added:<br>
 ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/TvExample/TvExample4_5.png)
@@ -113,7 +113,7 @@ To setup these folders in the settings do the following:
 2. Select the 'Movie Folders' Tab <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_1.png)
 3. Click the 'Add' button <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_2.png)
 4. Browse to the 'C:/Movies' folder and click 'Select Folder' <br> ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_3.png)
-5. The folder should now appear in the list. Click on it, and then hit the 'Add Subfolder' button.<br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_4.png)
+5. The folder should now appear in the list. Click on it, and then hit the 'Set a Sub-Folder as Child Root Folder' button.<br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_4.png)
 6. Select the 'Star Wars' folder and click 'OK' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_5.png)
 7. 'Star Wars' will now appear as a child of 'C:/Movies'. Click 'OK'<br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/MovieExample/MovieExample1_6.png)
 
@@ -142,11 +142,11 @@ The progress bar will update as it performs the scan. Once the scan is complete 
 
 There are organizational items in the list for all levels in the movie hierarchy. Content folders are renamed with a consistent format, which is:
 
-\<Movie Name\> \(<Release Year>\)<br>
+Movie Name (Release Year)
 
 Movie files within the content folders are also renamed a format that is specified in the settings. By default this format is:
 
-\<Movie Name\> \[<Release Year\>\]\[<Video Resolution\>\]\[<File Part\>\]<br>
+Movie Name \[Release Year]\[Video Resolution\]\[File Part\]<br>
 
 If the resolution or file part is unknown or not applicable that section is left out. If you wish to change this format, it can be edited in the Settings in the 'Movie File Name' tab.
 
@@ -225,7 +225,7 @@ Below is a summary of the proposed actions:
 
 - 30.Rock.S01E02.HDTV.x264-LOL.avi - Move into the existing folder for the show '30 Rock' (setup in earlier TV folder example) and rename it '30 Rock - s01e02 - The Aftermath.avi'
 - Seinfeld.S09E23E24.HDTV.x264-LOL.avi - Rename the file to 'Seinfeld - s09e23e24 - The Finale (1 & 2).avi', create a folder for it in 'C:\TV Series' (the root TV folder set as default in settings), and move it there (the show 'Seinfeld' was not previously setup as a show, but _meticumedia_ was still able to identify it and propose actions accordingly)
-- Seven Psychopaths 2012 720p BRRip AC3 x264 Blurg.mkv - Rename the file to 'Seven Psychopaths <a href='2012.md'>2012</a><a href='720p.md'>720p</a>.mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
+- Seven Psychopaths 2012 720p BRRip AC3 x264 Blurg.mkv - Rename the file to 'Seven Psychopaths \[2012\]\[720p\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
 - sw.ep3.cd1.avi - <i>meticumedia</i> was unable to identify this file, no action proposed
 - sw.ep3.cd2.avi - <i>meticumedia</i> was unable to identify this file, no action proposed
 - thematrix.xvid.avi - Rename the file to 'The Matrix <a href='1999.md'>1999</a>.mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
