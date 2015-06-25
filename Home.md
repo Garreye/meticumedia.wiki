@@ -1,7 +1,7 @@
 _meticumedia_ is a windows application which automates TV and movie file organization:
   * Rename TV episode files to user-defined format (with handling for double episodes)
   * Rename movie files to user-defined format
-  * Manage TV/movie folder structure
+  * Organize TV/movie folder structure
   * Check for missing TV episodes
   * Move files from your download folder
 
