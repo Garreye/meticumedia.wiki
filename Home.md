@@ -5,12 +5,12 @@ _meticumedia_ is a windows application which automates TV and movie file organiz
   * Check for missing TV episodes
   * Move files from your download folder
 
-# Installation #
-Downloads available at [Google drive](https://drive.google.com/folderview?id=0B1Haz1DPaT-2NmM3SWJaVXVsbVk&usp=sharing#list).
+# Installation
+Downloads available at [Google drive](https://drive.google.com/folderview?id=0B1Haz1DPaT-2NmM3SWJaVXVsbVk&usp=sharing#list). Release notes available [here](https://github.com/Garreye/meticumedia/wiki/ReleaseNotes)
 
 See the [getting started guide](https://github.com/Garreye/meticumedia/wiki/GettingStarted) for basics on using _meticumedia_.
 
-# Settings #
+# Settings
 The settings in _meticumedia_ allow the user to specify:
   * TV and movie folders directories
   * The format for TV episode file names
@@ -18,7 +18,7 @@ The settings in _meticumedia_ allow the user to specify:
   * Folders to scan for new TV/movie files (e.g. downloads folder)
   * File types used in scanning
 
-# Interface #
+# Interface
 _meticumedia_ has the following tabs in its interface:
   * TV Shows - displays the TV shows found in TV folders and episodes for selected show
   * TV Schedule - displays a list of recent or upcoming TV episodes (from shows in TV folders)
