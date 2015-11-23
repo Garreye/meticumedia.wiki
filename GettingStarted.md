@@ -215,7 +215,7 @@ In this example the directory 'C:\Downloads' is the directory where new TV and m
 5. The new folder will appear in the list of folders. Click 'OK' <br>![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample1_4.png)
 
 ### Run Scan
-To run a scan on the scan folder, go to the 'Scan' tab, select the 'Directory Check' option, and click 'Run':<br>
+To run a scan on the scan folder, go to the 'Scan' tab, select the 'Scan Folder Check' option, and click 'Run':<br>
 ![](https://github.com/Garreye/meticumedia/wiki/Images/GettingStarted/ScanFolderExample/ScanFolderExample2_1.png)
 
 The progress bar will update as it performs the scan. Once the scan is complete the results will be placed in the list below.<br>
@@ -228,7 +228,7 @@ Below is a summary of the proposed actions:
 - Seven Psychopaths 2012 720p BRRip AC3 x264 Blurg.mkv - Rename the file to 'Seven Psychopaths \[2012\]\[720p\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
 - sw.ep3.cd1.avi - _meticumedia_ was unable to identify this file, no action proposed
 - sw.ep3.cd2.avi - _meticumedia_ was unable to identify this file, no action proposed
-- thematrix.xvid.avi - Rename the file to 'The Matrix \[1999\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and movie it there
+- thematrix.xvid.avi - Rename the file to 'The Matrix \[1999\].mkv', create a folder for it in 'C:\Movies' (the root movie folder set as default in settings), and move it there
 - thewire.203.hdtv-lol.mp4 - Move into the existing folder for the show 'The Wire' (setup in earlier TV folder example) and rename it 'The Wire - s02e03 - Hot Shots.avi'
 
 The 2 items that _meticumedia_ was unable to match are the first and second part of the Star Wars Episode III movie. It was unable to match to them because of the abbreviation of the movie name. Action for these items can be specified manually as follows:
