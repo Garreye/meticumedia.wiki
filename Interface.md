@@ -16,7 +16,7 @@ The shows in the list will be colored as follows:
   * Grey: Show is marked as watched
   * Red: Folder has not been matched to a show in the database
 
-Selecting a show in the displayed list will cause it to its information and episodes to be loaded in the panel on the left. Episodes can be filtered and grouped in a number of ways. Episodes are colored based on their status, which will also be indicated in brackets (with the exception of episodes are located in the show's folder, which will simple be black).
+Selecting a show in the displayed list will cause its information and episodes to be loaded in the panel on the left. Episodes can be filtered and grouped in a number of ways. Episodes are colored based on their status, which will also be indicated in brackets (with the exception of episodes are located in the show's folder, which will simple be black).
 
 ## TV Schedule Tab ##
 Displays a list of recent or upcoming TV episodes (from shows in TV folders).
@@ -69,7 +69,7 @@ Queue of current organization action being processed (runs asynchronously, so th
 
 ![Queue Tab](https://github.com/Garreye/meticumedia/wiki/Images//Interface/QueueTab.jpg)
 
-The entire queue can be paused by clicking the 'Pause' button. Each item in the list can be modified by righ-clicking and selecting and action, or by clicking on one of the buttons:
+The entire queue can be paused by clicking the 'Pause' button. Each item in the list can be modified by right-clicking and selecting an action, or by clicking on one of the buttons:
   * ||: pause the selected item(s)
   * |>: resume the selected item(s)
   * X: remove (cancel) the selected item(s) from the queue
